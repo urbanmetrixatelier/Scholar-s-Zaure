@@ -24,7 +24,7 @@ button{background:#6b4a35;color:#f4ede6;border:0;border-radius:22px;height:40px;
 </script>
 <script>
 (function(){
-var N=44,R=1500/1061,stage=document.getElementById('stage'),wrap=document.getElementById('wrap'),el=document.getElementById('book');
+var N=48,R=1500/1061,stage=document.getElementById('stage'),wrap=document.getElementById('wrap'),el=document.getElementById('book');
 for(var i=1;i<=N;i++){var d=document.createElement('div');d.className='pg';if(i==1||i==N)d.setAttribute('data-density','hard');
   var im=document.createElement('img');im.alt='Page '+i;im.src='book/p'+(i<10?'0':'')+i+'.jpg';if(i>4)im.loading='lazy';d.appendChild(im);el.appendChild(d);}
 var sw=stage.clientWidth,sh=stage.clientHeight,two=sw/sh>2.2;           /* two landscape pages only fit on a very wide screen */
